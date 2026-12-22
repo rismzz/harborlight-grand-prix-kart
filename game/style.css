@@ -1,0 +1,25 @@
+/* Harborlight Grand Prix — page shell. The game itself is one canvas;
+   this file only frames it like a little arcade cabinet on a desk. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #3b2a63 0%, transparent 60%),
+    radial-gradient(900px 600px at 85% 110%, #123a4d 0%, transparent 55%),
+    #0d1020;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+body { display: grid; place-items: center; }
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: min(100vh, calc(100vw / 1.6));
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px rgba(255,196,86,.25), 0 0 42px rgba(255,140,66,.18);
+  touch-action: none;
+  cursor: pointer;
+}
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
